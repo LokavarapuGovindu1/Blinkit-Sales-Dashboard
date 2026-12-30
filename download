@@ -1,0 +1,5 @@
+~$*
+*.tmp
+.pbi/
+Thumbs.db
+.DS_Store
